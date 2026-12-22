@@ -1,6 +1,6 @@
 ---
 extends: existence
-message: "Remove or rephrase `%s`: hedging weakens ideas."
+message: "Delete `%s`, or say how sure you are and why."
 link: https://typely.com/blog/hedging/
 ignorecase: true
 level: warning
